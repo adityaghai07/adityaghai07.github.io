@@ -3,8 +3,53 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Aditya Ghai | ML &amp; AI Engineer</title>
-  <meta name="description" content="Aditya Ghai, ML &amp; AI Engineer. LLM pretraining, AI infrastructure, and production ML across 3 startups. Teaching hard ML on YouTube." />
+  <title>Aditya Ghai | ML Systems &amp; AI Engineer</title>
+  <meta name="description" content="Aditya Ghai, ML Systems &amp; AI Engineer at CARS24 Labs (prev. Rimo Tokyo). LLM pretraining, distributed training, NVIDIA Megatron-LM contributor, and production ML serving 1M+ users." />
+  <meta name="theme-color" content="#ffffff" />
+  <link rel="canonical" href="https://adityaghai07.github.io/" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://adityaghai07.github.io/" />
+  <meta property="og:title" content="Aditya Ghai | ML Systems &amp; AI Engineer" />
+  <meta property="og:description" content="ML Systems &amp; AI Engineer. LLM pretraining, distributed training, NVIDIA Megatron-LM contributor, production evals &amp; inference across 3 startups." />
+  <meta property="og:image" content="https://adityaghai07.github.io/assets/yt_distributed_training.jpg" />
+  <meta property="og:image:width" content="1100" />
+  <meta property="og:image:height" content="618" />
+
+  <!-- Twitter / X Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:creator" content="@aditya_ghai07" />
+  <meta name="twitter:title" content="Aditya Ghai | ML Systems &amp; AI Engineer" />
+  <meta name="twitter:description" content="ML Systems &amp; AI Engineer. LLM pretraining, distributed training, NVIDIA Megatron-LM contributor, production evals &amp; inference across 3 startups." />
+  <meta name="twitter:image" content="https://adityaghai07.github.io/assets/yt_distributed_training.jpg" />
+
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Aditya Ghai",
+    "url": "https://adityaghai07.github.io/",
+    "image": "https://adityaghai07.github.io/assets/aditya_pic.jpg",
+    "jobTitle": "Machine Learning Engineer",
+    "worksFor": {
+      "@type": "Organization",
+      "name": "CARS24",
+      "url": "https://labs.cars24.com"
+    },
+    "sameAs": [
+      "https://github.com/adityaghai07",
+      "https://www.linkedin.com/in/aditya-ghai/",
+      "https://x.com/aditya_ghai07",
+      "https://www.youtube.com/@adityaghai220",
+      "https://medium.com/@adityaghailbdrp1",
+      "https://www.kaggle.com/adityaghai02"
+    ]
+  }
+  </script>
+
+  <script>document.documentElement.classList.add('js');</script>
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23111'/%3E%3Ctext x='32' y='44' font-family='Helvetica,Arial,sans-serif' font-size='30' font-weight='700' fill='%23fff' text-anchor='middle'%3EAG%3C/text%3E%3C/svg%3E" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -14,10 +59,12 @@
 </head>
 <body>
 
+  <a href="#main" class="skip-link">Skip to content</a>
+
   <!-- Nav -->
-  <nav class="nav" id="nav">
-    <a href="#" class="nav__logo">AG</a>
-    <button class="nav__toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+  <nav class="nav" id="nav" aria-label="Primary">
+    <a href="#" class="nav__logo" aria-label="Aditya Ghai Home">AG</a>
+    <button class="nav__toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="navLinks">
       <span></span><span></span><span></span>
     </button>
     <ul class="nav__links" id="navLinks">
@@ -25,10 +72,13 @@
       <li><a href="#teaching">Teaching</a></li>
       <li><a href="#projects">Projects</a></li>
       <li><a href="#achievements">Awards</a></li>
-      <li><a href="#blog">Blog</a></li>
+      <li><a href="#blog">Writing</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
   </nav>
+  <div class="nav__backdrop" id="navBackdrop" aria-hidden="true"></div>
+
+  <main id="main">
 
   <!-- Hero -->
   <section class="hero" id="hero">
@@ -36,24 +86,25 @@
 
     <div class="hero__content reveal">
       <div class="hero__tags">
+        <span class="hero__pill">ML Systems &amp; Evals</span>
         <span class="hero__pill">LLM Pretraining</span>
-        <span class="hero__pill">AI Infra &amp; Systems</span>
+        <a class="hero__pill hero__pill--link" href="#achievements">NVIDIA Megatron-LM</a>
         <span class="hero__pill hero__pill--mark">3&times; Startups</span>
-        <a class="hero__pill hero__pill--link" href="https://vithos.in" target="_blank" rel="noopener">Building Vithos &#8599;</a>
-        <a class="hero__pill hero__pill--link" href="#teaching">Teaching Hard ML</a>
+        <a class="hero__pill hero__pill--link" href="https://vithos.in" target="_blank" rel="noopener noreferrer">Building Vithos &#8599;</a>
       </div>
 
       <h1 class="hero__name">Aditya Ghai</h1>
 
       <p class="hero__desc">
-        I work on hard problems: pretraining large language models, designing AI infrastructure,
-        and shipping production-grade ML at <strong>3 startups</strong>. When I'm not building, I break down
-        the hard parts of ML <a href="#teaching">on YouTube</a>.
+        I work on hard ML systems problems: pretraining language models, distributed training,
+        production evals, and high-throughput inference across <strong>3 startups</strong>.
+        When I'm not building, I break down the hard parts of ML <a href="#teaching">on YouTube</a>.
       </p>
 
       <div class="hero__cta">
         <a href="#projects" class="btn btn--primary">View Projects</a>
         <a href="#teaching" class="btn btn--outline">Watch Teaching</a>
+        <a href="#contact" class="btn btn--ghost">Get in Touch &rarr;</a>
       </div>
     </div>
 
@@ -63,20 +114,20 @@
         <span class="hero__stat-label">Startups Shipped At</span>
       </div>
       <div class="hero__stat">
-        <span class="hero__stat-value">5&times;</span>
-        <span class="hero__stat-label">Hackathon Wins</span>
+        <span class="hero__stat-value">1M+</span>
+        <span class="hero__stat-label">Users Served</span>
+      </div>
+      <div class="hero__stat">
+        <a class="hero__stat-value hero__stat-value--link" href="#achievements">3 PRs</a>
+        <span class="hero__stat-label">Merged in Megatron-LM</span>
       </div>
       <div class="hero__stat">
         <span class="hero__stat-value">225M</span>
         <span class="hero__stat-label">Param LLM from Scratch</span>
       </div>
       <div class="hero__stat">
-        <span class="hero__stat-value">800K</span>
-        <span class="hero__stat-label">Users Served</span>
-      </div>
-      <div class="hero__stat">
-        <a class="hero__stat-value hero__stat-value--link" href="https://vithos.in" target="_blank" rel="noopener">Vithos</a>
-        <span class="hero__stat-label">AI Health Platform</span>
+        <span class="hero__stat-value">5&times;</span>
+        <span class="hero__stat-label">Hackathon Wins</span>
       </div>
     </div>
   </section>
@@ -88,7 +139,7 @@
         <span class="section__index mono">01</span>
         <h2 class="section__title">Experience</h2>
       </div>
-      <p class="section__subtitle reveal">Building and shipping ML in production across <strong>3 startups</strong>, from LLM systems to on-device computer vision.</p>
+      <p class="section__subtitle reveal">Building and shipping ML in production across <strong>3 startups</strong>, from LLM systems and evals to on-device computer vision.</p>
 
       <div class="timeline">
 
@@ -97,9 +148,9 @@
           <article class="timeline__card">
             <span class="timeline__date mono">Oct 2026 &ndash; Present</span>
             <h3>Machine Learning Engineer</h3>
-            <p class="timeline__company">CARS24, India</p>
+            <p class="timeline__company"><a href="https://labs.cars24.com" target="_blank" rel="noopener noreferrer" class="link-underline">CARS24 Labs</a>, India</p>
             <ul class="timeline__list">
-              <li>Building production evaluation (evals) systems.</li>
+              <li>Building production evaluation (evals) systems for LLM and ML workflows.</li>
             </ul>
           </article>
         </div>
@@ -109,11 +160,12 @@
           <article class="timeline__card">
             <span class="timeline__date mono">Sept 2025 &ndash; Oct 2026</span>
             <h3>SDE (ML + Dev)</h3>
-            <p class="timeline__company">Rimo LLC, Japan <span class="dot-sep">&bull;</span> Remote</p>
+            <p class="timeline__company"><a href="https://rimo.app" target="_blank" rel="noopener noreferrer" class="link-underline">Rimo LLC</a>, Tokyo, Japan <span class="dot-sep">&bull;</span> Remote</p>
             <ul class="timeline__list">
-              <li>Architected and shipped RAG chat end-to-end, a production meeting transcript search system serving 800K users, on a 3-service microarchitecture (Go/Python + Cloud Run Jobs), with full ownership from design to deployment monitoring.</li>
+              <li>Architected and shipped RAG chat end-to-end, a production meeting transcript search system serving 1M+ users on a 3-service microarchitecture (Go/Python + Cloud Run Jobs), with full ownership from design to production monitoring.</li>
               <li>Built a real-time SSE streaming pipeline combining BM25 + Dense vector search (Ruri embeddings), RRF, and RuriV3 reranking; reduced query latency by 12% handling ~6,500 req/sec in production.</li>
               <li>Designed an async distributed indexing system on GCP Cloud Run Jobs (NVIDIA L4 GPU) for chunking, embedding generation, and MongoDB Atlas writes, decoupled from the API layer to eliminate resource contention at scale.</li>
+              <li>Built <span class="mono">rimo-cli</span> and the Rimo MCP server, and worked on in-house LLM inference infrastructure.</li>
             </ul>
           </article>
         </div>
@@ -132,6 +184,31 @@
         </div>
 
       </div>
+
+      <!-- Technical Stack -->
+      <div class="stack reveal" aria-label="Technical stack">
+        <div class="stack__head">
+          <span class="mono stack__eyebrow">Technical Stack</span>
+        </div>
+        <dl class="stack__grid">
+          <div class="stack__row">
+            <dt class="mono">Languages</dt>
+            <dd>Python, Go, C++</dd>
+          </div>
+          <div class="stack__row">
+            <dt class="mono">Training</dt>
+            <dd>PyTorch, JAX, Megatron-LM, Distributed Training (DDP, Pipeline Parallelism), TensorFlow</dd>
+          </div>
+          <div class="stack__row">
+            <dt class="mono">Serving &amp; Systems</dt>
+            <dd>vLLM, NVIDIA Triton, FastAPI, gRPC, MCP, Eval Systems</dd>
+          </div>
+          <div class="stack__row">
+            <dt class="mono">Infra &amp; Data</dt>
+            <dd>GCP, AWS, Docker, PostgreSQL, MongoDB Atlas, Redis, MLflow</dd>
+          </div>
+        </dl>
+      </div>
     </div>
   </section>
 
@@ -149,39 +226,19 @@
 
       <div class="videos__grid">
 
-        <a class="video-card reveal" href="https://youtu.be/RI8iDYDbO48" target="_blank" rel="noopener">
-          <div class="video-card__thumb">
-            <img src="https://i.ytimg.com/vi/RI8iDYDbO48/maxresdefault.jpg"
-                 onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/RI8iDYDbO48/hqdefault.jpg';"
-                 alt="How LLM Training Actually Works" loading="lazy" />
-            <span class="video-card__play" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="currentColor" width="22" height="22"><path d="M8 5v14l11-7z"/></svg>
-            </span>
-          </div>
-          <div class="video-card__body">
-            <span class="video-card__eyebrow mono">YouTube</span>
-            <h3>How LLM Training Actually Works</h3>
-            <p>A ground-up walkthrough of what really happens when a large language model is trained.</p>
-            <div class="tags">
-              <span class="tag">Pretraining</span>
-              <span class="tag">LLMs</span>
-            </div>
-          </div>
-        </a>
-
-        <a class="video-card reveal" href="https://youtu.be/lXhB486NWzM" target="_blank" rel="noopener">
+        <a class="video-card reveal" href="https://youtu.be/lXhB486NWzM" target="_blank" rel="noopener noreferrer">
           <div class="video-card__thumb">
             <img src="assets/yt_distributed_training.jpg"
                  alt="Distributed Training Deep Dive in 3 Hours"
-                 width="1100" height="619" loading="lazy" decoding="async" />
+                 width="1100" height="618" loading="lazy" decoding="async" />
             <span class="video-card__play" aria-hidden="true">
               <svg viewBox="0 0 24 24" fill="currentColor" width="22" height="22"><path d="M8 5v14l11-7z"/></svg>
             </span>
           </div>
           <div class="video-card__body">
-            <span class="video-card__eyebrow mono">YouTube</span>
-            <h3>Distributed Training Deep Dive</h3>
-            <p>A three-hour deep dive into training large models across many GPUs.</p>
+            <span class="video-card__eyebrow mono">YouTube &middot; 3h Deep Dive</span>
+            <h3>Distributed Training Deep Dive in 3 Hours</h3>
+            <p>A ground-up three-hour deep dive into training large models across many GPUs, covering parallelism, comms, and memory tradeoffs.</p>
             <div class="tags">
               <span class="tag">Distributed Training</span>
               <span class="tag">Multi-GPU</span>
@@ -189,11 +246,32 @@
           </div>
         </a>
 
+        <a class="video-card reveal" href="https://youtu.be/RI8iDYDbO48" target="_blank" rel="noopener noreferrer">
+          <div class="video-card__thumb">
+            <img src="https://i.ytimg.com/vi/RI8iDYDbO48/maxresdefault.jpg"
+                 onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/RI8iDYDbO48/hqdefault.jpg';"
+                 alt="How LLM Training Actually Works"
+                 width="1280" height="720" loading="lazy" decoding="async" />
+            <span class="video-card__play" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="currentColor" width="22" height="22"><path d="M8 5v14l11-7z"/></svg>
+            </span>
+          </div>
+          <div class="video-card__body">
+            <span class="video-card__eyebrow mono">YouTube</span>
+            <h3>How LLM Training Actually Works</h3>
+            <p>A ground-up walkthrough of what really happens under the hood when a large language model is trained.</p>
+            <div class="tags">
+              <span class="tag">Pretraining</span>
+              <span class="tag">LLMs</span>
+            </div>
+          </div>
+        </a>
+
       </div>
 
       <div class="section__cta reveal">
-        <a href="https://youtube.com/@adityaghai220" target="_blank" rel="noopener" class="btn btn--primary btn--icon">
-          <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2 31.4 31.4 0 0 0 0 12a31.4 31.4 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1A31.4 31.4 0 0 0 24 12a31.4 31.4 0 0 0-.5-5.8zM9.6 15.6V8.4l6.3 3.6z"/></svg>
+        <a href="https://youtube.com/@adityaghai220" target="_blank" rel="noopener noreferrer" class="btn btn--primary btn--icon">
+          <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2 31.4 31.4 0 0 0 0 12a31.4 31.4 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1A31.4 31.4 0 0 0 24 12a31.4 31.4 0 0 0-.5-5.8zM9.6 15.6V8.4l6.3 3.6z"/></svg>
           Subscribe on YouTube
         </a>
       </div>
@@ -210,28 +288,29 @@
 
       <div class="projects__grid">
 
-        <a class="project-card reveal" href="https://github.com/adityaghai07/ag-hindi-slm" target="_blank" rel="noopener">
+        <a class="project-card project-card--featured reveal" href="https://github.com/adityaghai07/ag-hindi-slm" target="_blank" rel="noopener noreferrer">
           <div class="project-card__media">
-            <img class="project-card__img" src="assets/hindi_ag_slm.jpg" alt="AG Hindi SLM" loading="lazy" />
+            <img class="project-card__img" src="assets/hindi_ag_slm.jpg" alt="AG Hindi SLM" width="1200" height="396" loading="lazy" decoding="async" />
           </div>
           <div class="project-card__body">
             <div class="project-card__header">
-              <span class="mono project-card__label">01</span>
+              <span class="mono project-card__label">01 &middot; Featured</span>
               <span class="project-card__arrow" aria-hidden="true">&#8599;</span>
             </div>
             <h3>AG Hindi SLM</h3>
-            <p>A 225M parameter Hindi language model trained from scratch on ~4B tokens. Multi-head Latent Attention, Block Attention Residuals, and SwiGLU FFN. Trained on 3&times; RTX 4090s.</p>
+            <p>A 225M parameter Hindi language model trained from scratch on ~4B tokens. Built with Multi-head Latent Attention, Block Attention Residuals, and SwiGLU FFN, trained with DDP on 3&times; RTX 4090s.</p>
             <div class="tags">
               <span class="tag">DDP</span>
               <span class="tag">LLM Pretraining</span>
               <span class="tag">Custom Tokenizer</span>
+              <span class="tag">MLA</span>
             </div>
           </div>
         </a>
 
-        <a class="project-card reveal" href="https://github.com/adityaghai07/distbook" target="_blank" rel="noopener">
-          <div class="project-card__media">
-            <img class="project-card__img" src="assets/distbook.jpg" alt="distbook pipeline parallelism schedules" loading="lazy" />
+        <a class="project-card reveal" href="https://github.com/adityaghai07/distbook" target="_blank" rel="noopener noreferrer">
+          <div class="project-card__media project-card__media--dark">
+            <img class="project-card__img" src="assets/distbook.jpg" alt="distbook pipeline parallelism schedules" width="1100" height="550" loading="lazy" decoding="async" />
           </div>
           <div class="project-card__body">
             <div class="project-card__header">
@@ -248,9 +327,9 @@
           </div>
         </a>
 
-        <a class="project-card reveal" href="https://thehumanfunnel.in" target="_blank" rel="noopener">
+        <a class="project-card reveal" href="https://thehumanfunnel.in" target="_blank" rel="noopener noreferrer">
           <div class="project-card__media">
-            <img class="project-card__img" src="assets/thehumanfunnel.jpg" alt="The Human Funnel" loading="lazy" />
+            <img class="project-card__img" src="assets/thehumanfunnel.jpg" alt="The Human Funnel" width="1200" height="675" loading="lazy" decoding="async" />
           </div>
           <div class="project-card__body">
             <div class="project-card__header">
@@ -267,7 +346,7 @@
           </div>
         </a>
 
-        <a class="project-card reveal" href="https://github.com/adityaghai07/YtMoodLens" target="_blank" rel="noopener">
+        <a class="project-card reveal" href="https://github.com/adityaghai07/YtMoodLens" target="_blank" rel="noopener noreferrer">
           <div class="project-card__media">
             <!-- Source is attached by JS only once the card nears the viewport,
                  so the clip never competes with the initial page load. -->
@@ -290,9 +369,9 @@
           </div>
         </a>
 
-        <a class="project-card reveal" href="https://vithos.in" target="_blank" rel="noopener">
+        <a class="project-card reveal" href="https://vithos.in" target="_blank" rel="noopener noreferrer">
           <div class="project-card__media">
-            <img class="project-card__img" src="assets/vithos.jpg" alt="Vithos" loading="lazy" />
+            <img class="project-card__img" src="assets/vithos.jpg" alt="Vithos" width="1200" height="675" loading="lazy" decoding="async" />
           </div>
           <div class="project-card__body">
             <div class="project-card__header">
@@ -324,8 +403,20 @@
       <div class="achievements__grid">
 
         <article class="achievement-card reveal">
+          <div class="achievement-card__media achievement-card__media--dark-contain">
+            <img class="achievement-card__img" src="assets/megatron_prs.svg" alt="NVIDIA Megatron-LM Merged Pull Requests" width="800" height="500" loading="lazy" decoding="async" />
+          </div>
+          <div class="achievement-card__body">
+            <span class="achievement-card__date mono">2025 &ndash; 2026</span>
+            <h3>NVIDIA Megatron-LM Contributor</h3>
+            <p class="achievement-card__issuer">NVIDIA <span class="dot-sep">&bull;</span> Open Source</p>
+            <p>Merged upstream fixes for VLM RoPE and <span class="mono">rotary_base</span> propagation (<a href="https://github.com/NVIDIA/Megatron-LM/pull/6586" target="_blank" rel="noopener noreferrer" class="link-underline">#6586</a>), <span class="mono">TEActivationOp</span> ReGLU/ReLU routing (<a href="https://github.com/NVIDIA/Megatron-LM/pull/5999" target="_blank" rel="noopener noreferrer" class="link-underline">#5999</a>), and LLaVA decoder <span class="mono">qk_layernorm</span> specs (<a href="https://github.com/NVIDIA/Megatron-LM/pull/9481" target="_blank" rel="noopener noreferrer" class="link-underline">#9481</a>).</p>
+          </div>
+        </article>
+
+        <article class="achievement-card reveal">
           <div class="achievement-card__media">
-            <img class="achievement-card__img" src="assets/convolve.jpg" alt="Convolve 4.0 Winners" loading="lazy" />
+            <img class="achievement-card__img" src="assets/convolve.jpg" alt="Convolve 4.0 Winners" width="800" height="533" loading="lazy" decoding="async" />
           </div>
           <div class="achievement-card__body">
             <span class="achievement-card__date mono">Feb 2026</span>
@@ -337,31 +428,31 @@
 
         <article class="achievement-card reveal">
           <div class="achievement-card__media achievement-card__media--contain">
-            <img class="achievement-card__img" src="assets/kaggle.jpg" alt="Kaggle Notebooks Expert" loading="lazy" />
+            <img class="achievement-card__img" src="assets/kaggle.jpg" alt="Kaggle Notebooks Expert" width="800" height="446" loading="lazy" decoding="async" />
           </div>
           <div class="achievement-card__body">
             <span class="achievement-card__date mono">Jun 2025</span>
             <h3>Kaggle Notebooks Expert</h3>
             <p class="achievement-card__issuer">Kaggle</p>
-            <p>Recognized as a Notebooks Expert on the Kaggle platform, though I am not very active here :)</p>
+            <p>Recognized as a <a href="https://www.kaggle.com/adityaghai02" target="_blank" rel="noopener noreferrer" class="link-underline">Notebooks Expert</a> on Kaggle for community-upvoted technical ML notebooks and experiments.</p>
           </div>
         </article>
 
         <article class="achievement-card reveal">
           <div class="achievement-card__media">
-            <img class="achievement-card__img" src="assets/unsloth.jpg" alt="Direct Windows support for Unsloth" loading="lazy" />
+            <img class="achievement-card__img" src="assets/unsloth.jpg" alt="Direct Windows support for Unsloth" width="1000" height="624" loading="lazy" decoding="async" />
           </div>
           <div class="achievement-card__body">
             <span class="achievement-card__date mono">Feb 2025</span>
             <h3>Unsloth Bug Bounty ($300)</h3>
             <p class="achievement-card__issuer">Unsloth AI <span class="dot-sep">&bull;</span> Open Source</p>
-            <p>Fixed the Windows compatibility issue that blocked native installs, reworking dependency resolution so <span class="mono">pip install unsloth[windows]</span> works without manual setup. Shipped upstream and <a href="https://github.com/unslothai/unsloth/discussions/1849" target="_blank" rel="noopener" class="link-underline">announced as direct Windows support</a>. Not actively contributing there these days.</p>
+            <p>Fixed the Windows compatibility issue blocking native installs, reworking dependency resolution so <span class="mono">pip install unsloth[windows]</span> works without manual setup. Shipped upstream and <a href="https://github.com/unslothai/unsloth/discussions/1849" target="_blank" rel="noopener noreferrer" class="link-underline">announced as direct Windows support</a>.</p>
           </div>
         </article>
 
         <article class="achievement-card reveal">
           <div class="achievement-card__media">
-            <img class="achievement-card__img" src="assets/hackbyte.jpg" alt="MLH HackByte 2.0 Winner" loading="lazy" />
+            <img class="achievement-card__img" src="assets/hackbyte.jpg" alt="MLH HackByte 2.0 Winner" width="800" height="536" loading="lazy" decoding="async" />
           </div>
           <div class="achievement-card__body">
             <span class="achievement-card__date mono">Apr 2024</span>
@@ -373,49 +464,49 @@
 
         <article class="achievement-card reveal">
           <div class="achievement-card__media">
-            <img class="achievement-card__img" src="assets/indore.jpg" alt="IIT Indore AnalyticaX" loading="lazy" />
+            <img class="achievement-card__img" src="assets/indore.jpg" alt="IIT Indore AnalyticaX" width="800" height="554" loading="lazy" decoding="async" />
           </div>
           <div class="achievement-card__body">
             <span class="achievement-card__date mono">Mar 2024</span>
             <h3>AnalyticaX ML Competition Winner</h3>
             <p class="achievement-card__issuer">IIT Indore</p>
-            <p>Complete EDA + modelling on a complex real-world vaccination dataset, achieving 0.872 ROC-AUC with stratified cross-validation.</p>
+            <p>Complete EDA and modelling on a complex real-world vaccination dataset, achieving 0.872 ROC-AUC with stratified cross-validation.</p>
           </div>
         </article>
 
         <article class="achievement-card reveal">
-          <div class="achievement-card__media">
-            <img class="achievement-card__img" src="assets/roorkee_2.jpg" alt="ThermaOracle IIT Roorkee" loading="lazy" />
+          <div class="achievement-card__media achievement-card__media--dark-contain">
+            <img class="achievement-card__img" src="assets/roorkee_2.jpg" alt="ThermaOracle IIT Roorkee" width="800" height="787" loading="lazy" decoding="async" />
           </div>
           <div class="achievement-card__body">
             <span class="achievement-card__date mono">Mar 2024</span>
-            <h3>ThermaOracle ML Competition Winners</h3>
+            <h3>ThermaOracle ML Competition Winner</h3>
             <p class="achievement-card__issuer">IIT Roorkee</p>
-            <p>Surpassed teams from top IITs in an advanced forecasting &amp; regressive temperature prediction competition with intricate data design.</p>
+            <p>Surpassed teams from top IITs in an advanced forecasting and regressive temperature prediction competition with careful feature engineering and ensemble design.</p>
           </div>
         </article>
 
         <article class="achievement-card reveal">
           <div class="achievement-card__media">
-            <img class="achievement-card__img" src="assets/jodhpur.jpg" alt="IIT Jodhpur BioInnovate" loading="lazy" />
+            <img class="achievement-card__img" src="assets/jodhpur.jpg" alt="IIT Jodhpur BioInnovate" width="800" height="565" loading="lazy" decoding="async" />
           </div>
           <div class="achievement-card__body">
             <span class="achievement-card__date mono">Jan 2024</span>
             <h3>AI BioInnovate Hackathon Champion</h3>
             <p class="achievement-card__issuer">IIT Jodhpur</p>
-            <p>Devised a computationally efficient clustering approach for the Moses dataset (1.5M molecules in SMILES format), maintaining high accuracy while minimizing resources.</p>
+            <p>Devised a computationally efficient clustering approach for the MOSES dataset (1.5M molecules in SMILES format), maintaining high accuracy while minimizing compute resources.</p>
           </div>
         </article>
 
         <article class="achievement-card reveal">
           <div class="achievement-card__media">
-            <img class="achievement-card__img" src="assets/sih.jpg" alt="Smart India Hackathon 2023 Finalist" loading="lazy" />
+            <img class="achievement-card__img" src="assets/sih.jpg" alt="Smart India Hackathon 2023 Finalist" width="1000" height="626" loading="lazy" decoding="async" />
           </div>
           <div class="achievement-card__body">
             <span class="achievement-card__date mono">Dec 2023</span>
             <h3>Smart India Hackathon Finalist</h3>
             <p class="achievement-card__issuer">Ministry of Education, Govt. of India</p>
-            <p>Reached the national grand finale of India's largest hackathon, selected from thousands of teams across the country to build a solution for a government problem statement. Was in my 1st year at the time, so no win :)</p>
+            <p>Reached the national grand finale of India's largest hackathon as a first-year undergrad, selected from thousands of teams nationwide to build a solution for a government problem statement.</p>
           </div>
         </article>
 
@@ -430,14 +521,14 @@
         <span class="section__index mono">05</span>
         <h2 class="section__title">Writing</h2>
       </div>
-      <p class="section__subtitle reveal">Latest articles from Medium.</p>
+      <p class="section__subtitle reveal">Deep-dive engineering notes from Medium.</p>
 
       <div class="blog__grid" id="blogGrid">
         <div class="blog__loading mono">Loading articles&hellip;</div>
       </div>
 
       <div class="section__cta reveal">
-        <a href="https://medium.com/@adityaghailbdrp1" target="_blank" rel="noopener" class="btn btn--outline">
+        <a href="https://medium.com/@adityaghailbdrp1" target="_blank" rel="noopener noreferrer" class="btn btn--outline">
           Read all articles &rarr;
         </a>
       </div>
@@ -454,29 +545,37 @@
 
       <div class="contact__inner reveal">
         <div class="contact__photo">
-          <div class="contact__avatar" id="avatar"><img src="assets/aditya_pic.jpg" alt="Aditya Ghai" width="400" height="400" loading="lazy" decoding="async" /></div>
+          <div class="contact__avatar" id="avatar"><img src="assets/aditya_pic.jpg" alt="Aditya Ghai" width="276" height="400" loading="lazy" decoding="async" /></div>
         </div>
         <div class="contact__info">
           <p>
-            Feel free to reach out for collaborations, research discussions, or just a friendly chat about ML &amp; AI.
-            I'm currently building <a href="https://vithos.in" target="_blank" rel="noopener" class="link-underline">Vithos</a>
-            and teaching hard ML on <a href="https://youtube.com/@adityaghai220" target="_blank" rel="noopener" class="link-underline">YouTube</a>.
+            Feel free to reach out for ML systems roles, research collaborations, or technical discussions.
+            I'm currently building production evals at <a href="https://labs.cars24.com" target="_blank" rel="noopener noreferrer" class="link-underline">CARS24 Labs</a>,
+            shipping <a href="https://vithos.in" target="_blank" rel="noopener noreferrer" class="link-underline">Vithos</a>,
+            and teaching hard ML on <a href="https://youtube.com/@adityaghai220" target="_blank" rel="noopener noreferrer" class="link-underline">YouTube</a>.
           </p>
+          <div class="contact__email-row">
+            <a href="mailto:adityaghailbdrp1@gmail.com" class="btn btn--primary btn--sm">Email Me</a>
+            <button type="button" class="btn btn--outline btn--sm" id="copyEmail" data-email="adityaghailbdrp1@gmail.com">Copy Email</button>
+          </div>
           <div class="contact__links">
-            <a href="https://youtube.com/@adityaghai220" target="_blank" rel="noopener" aria-label="YouTube" title="YouTube">
-              <svg viewBox="0 0 24 24" fill="currentColor" width="24" height="24"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2 31.4 31.4 0 0 0 0 12a31.4 31.4 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1A31.4 31.4 0 0 0 24 12a31.4 31.4 0 0 0-.5-5.8zM9.6 15.6V8.4l6.3 3.6z"/></svg>
+            <a href="https://github.com/adityaghai07" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub">
+              <svg viewBox="0 0 24 24" fill="currentColor" width="24" height="24" aria-hidden="true"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
             </a>
-            <a href="https://github.com/adityaghai07" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub">
-              <svg viewBox="0 0 24 24" fill="currentColor" width="24" height="24"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+            <a href="https://www.linkedin.com/in/aditya-ghai/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn">
+              <svg viewBox="0 0 24 24" fill="currentColor" width="24" height="24" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
             </a>
-            <a href="https://www.linkedin.com/in/aditya-ghai/" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn">
-              <svg viewBox="0 0 24 24" fill="currentColor" width="24" height="24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+            <a href="https://youtube.com/@adityaghai220" target="_blank" rel="noopener noreferrer" aria-label="YouTube" title="YouTube">
+              <svg viewBox="0 0 24 24" fill="currentColor" width="24" height="24" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2 31.4 31.4 0 0 0 0 12a31.4 31.4 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1A31.4 31.4 0 0 0 24 12a31.4 31.4 0 0 0-.5-5.8zM9.6 15.6V8.4l6.3 3.6z"/></svg>
             </a>
-            <a href="https://x.com/aditya_ghai07" target="_blank" rel="noopener" aria-label="X / Twitter" title="X">
-              <svg viewBox="0 0 24 24" fill="currentColor" width="24" height="24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+            <a href="https://x.com/aditya_ghai07" target="_blank" rel="noopener noreferrer" aria-label="X" title="X">
+              <svg viewBox="0 0 24 24" fill="currentColor" width="24" height="24" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
             </a>
-            <a href="https://medium.com/@adityaghailbdrp1" target="_blank" rel="noopener" aria-label="Medium" title="Medium">
-              <svg viewBox="0 0 24 24" fill="currentColor" width="24" height="24"><path d="M13.54 12a6.8 6.8 0 01-6.77 6.82A6.8 6.8 0 010 12a6.8 6.8 0 016.77-6.82A6.8 6.8 0 0113.54 12zm7.42 0c0 3.54-1.51 6.42-3.38 6.42-1.87 0-3.39-2.88-3.39-6.42s1.52-6.42 3.39-6.42 3.38 2.88 3.38 6.42M24 12c0 3.17-.53 5.75-1.19 5.75-.66 0-1.19-2.58-1.19-5.75s.53-5.75 1.19-5.75C23.47 6.25 24 8.83 24 12z"/></svg>
+            <a href="https://medium.com/@adityaghailbdrp1" target="_blank" rel="noopener noreferrer" aria-label="Medium" title="Medium">
+              <svg viewBox="0 0 24 24" fill="currentColor" width="24" height="24" aria-hidden="true"><path d="M13.54 12a6.8 6.8 0 01-6.77 6.82A6.8 6.8 0 010 12a6.8 6.8 0 016.77-6.82A6.8 6.8 0 0113.54 12zm7.42 0c0 3.54-1.51 6.42-3.38 6.42-1.87 0-3.39-2.88-3.39-6.42s1.52-6.42 3.39-6.42 3.38 2.88 3.38 6.42M24 12c0 3.17-.53 5.75-1.19 5.75-.66 0-1.19-2.58-1.19-5.75s.53-5.75 1.19-5.75C23.47 6.25 24 8.83 24 12z"/></svg>
+            </a>
+            <a href="https://www.kaggle.com/adityaghai02" target="_blank" rel="noopener noreferrer" aria-label="Kaggle" title="Kaggle">
+              <svg viewBox="0 0 24 24" fill="currentColor" width="24" height="24" aria-hidden="true"><path d="M18.825 23.859c-.022.092-.117.141-.281.141h-3.139c-.187 0-.351-.082-.492-.248l-5.178-6.589-1.448 1.374v5.111c0 .235-.117.352-.351.352H5.505c-.236 0-.354-.117-.354-.352V.353c0-.233.118-.353.354-.353h2.431c.234 0 .351.12.351.353v14.343l6.203-6.272c.165-.165.33-.246.495-.246h3.239c.144 0 .236.06.285.18.046.149.034.255-.036.315l-6.555 6.344 6.836 8.507c.095.104.117.208.07.358"/></svg>
             </a>
           </div>
         </div>
@@ -484,10 +583,12 @@
     </div>
   </section>
 
+  </main>
+
   <footer class="footer">
     <div class="container footer__inner">
       <p class="mono">&copy; 2026 Aditya Ghai</p>
-      <p class="mono footer__meta">Building <a href="https://vithos.in" target="_blank" rel="noopener">Vithos</a> &middot; Teaching on <a href="https://youtube.com/@adityaghai220" target="_blank" rel="noopener">YouTube</a></p>
+      <p class="mono footer__meta">Building <a href="https://vithos.in" target="_blank" rel="noopener noreferrer">Vithos</a> &middot; Teaching on <a href="https://youtube.com/@adityaghai220" target="_blank" rel="noopener noreferrer">YouTube</a></p>
     </div>
   </footer>
 
